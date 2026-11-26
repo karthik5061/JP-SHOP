@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f3ed" />
+    <meta name="description" content="Thoughtful objects for slower mornings and softer evenings. Shop the Morrow edit." />
+    <title>Morrow — little things, well made</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">A little slower, a little better <span>·</span> Free shipping on orders over ₹1,999</div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Morrow home">morrow<span>®</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+        <a href="#story">Our point of view</a>
+        <a href="#newsletter">Notes from Morrow</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" id="search-toggle" aria-label="Open search" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        </button>
+        <button class="cart-trigger" id="cart-trigger" aria-label="Open shopping bag">
+          Bag <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">THE EVERYDAY EDIT · VOL. 04</p>
+          <h1 id="hero-title">Make room<br />for <em>morrow.</em></h1>
+          <p class="hero-description">Considered things for the everyday. Made to be used, loved, and kept close.</p>
+          <a class="button button-dark" href="#shop">Shop the edit <span aria-hidden="true">↗</span></a>
+          <p class="hero-footnote">Small-batch finds for a home that feels like you.</p>
+        </div>
+        <div class="hero-art" aria-label="Still life illustration of a vase and a sunny window" role="img">
+          <div class="sun"></div>
+          <div class="window-frame"><div></div><div></div><div></div><div></div></div>
+          <div class="hero-stem stem-one"></div><div class="hero-stem stem-two"></div>
+          <div class="hero-leaf leaf-one"></div><div class="hero-leaf leaf-two"></div><div class="hero-leaf leaf-three"></div>
+          <div class="hero-vase"><div class="vase-neck"></div></div>
+          <div class="hero-book"></div><div class="hero-book book-two"></div>
+          <span class="art-note">A softer kind of Sunday</span>
+          <span class="art-number">01 / 04</span>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">A GOOD PLACE TO BEGIN</p><h2 id="shop-title">The little things</h2></div>
+          <p class="section-note">Useful, lovely, and better with time.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="category-tabs" role="group" aria-label="Filter products by category">
+            <button class="category-tab is-active" data-category="all">Everything <span>06</span></button>
+            <button class="category-tab" data-category="home">Home <span>03</span></button>
+            <button class="category-tab" data-category="table">Table <span>02</span></button>
+            <button class="category-tab" data-category="carry">Carry <span>01</span></button>
+          </div>
+          <label class="search-box" id="search-box"><span class="visually-hidden">Search products</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.2 4.2"></path></svg><input id="search-input" type="search" placeholder="Looking for something?" /></label>
+          <label class="sort-control">Sort <select id="sort-select" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-search" id="empty-search" hidden>No little things found. Try another search.</p>
+      </section>
+
+      <section class="story-section" id="story">
+        <div class="story-mark" aria-hidden="true">m.</div>
+        <div class="story-copy"><p class="eyebrow">A NOTE FROM US</p><h2>Buy less.<br /><em>Keep longer.</em></h2><p>We believe the things around us should earn their place. So we look for thoughtful materials, honest makers, and details that feel good every single day.</p><a href="#shop" class="text-link">Find your everyday favourite <span aria-hidden="true">→</span></a></div>
+        <div class="story-stamp"><span>MADE FOR</span><strong>the<br />ordinary<br />magic</strong><span>OF EVERYDAY</span></div>
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <p class="eyebrow">A NOTE EVERY NOW & THEN</p><h2>Good things, <em>in your inbox.</em></h2>
+        <form id="newsletter-form"><label class="visually-hidden" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required /><button type="submit" aria-label="Subscribe">Join us <span aria-hidden="true">↗</span></button></form>
+        <p id="newsletter-message" class="newsletter-message">A quiet little note. No noise, ever.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark" href="#top">morrow<span>®</span></a><p>Thoughtful things for the everyday.</p><p>© 2026 Morrow Studio</p></footer>
+
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-modal="true" role="dialog" aria-hidden="true">
+      <div class="drawer-header"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h2 id="cart-title">Shopping bag <span id="bag-item-count">(0)</span></h2></div><button class="icon-button close-drawer" aria-label="Close shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><span class="empty-bag-icon">○</span><h3>A little room for something lovely.</h3><p>Your bag is waiting for its first find.</p><button class="button button-dark" id="continue-shopping">Keep looking</button></div>
+      <div class="cart-footer" id="cart-footer" hidden><p class="shipping-message" id="shipping-message"></p><div class="shipping-track"><span id="shipping-progress"></span></div><div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><p class="tax-note">Shipping is calculated at checkout.</p><button class="button button-dark checkout-button" id="checkout-button">Continue to checkout <span aria-hidden="true">→</span></button><p class="secure-note">A calm, simple checkout. Always.</p></div>
+    </aside>
+
+    <section class="checkout-modal" id="checkout-modal" aria-labelledby="checkout-title" aria-modal="true" role="dialog" aria-hidden="true">
+      <div class="checkout-top"><a class="wordmark" href="#top">morrow<span>®</span></a><button class="icon-button close-checkout" aria-label="Close checkout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div>
+      <div class="checkout-layout">
+        <div class="checkout-form-wrap">
+          <button class="back-to-bag" id="back-to-bag">← Back to bag</button>
+          <p class="eyebrow">JUST A FEW DETAILS</p><h1 id="checkout-title">Checkout</h1>
+          <form id="checkout-form">
+            <fieldset><legend>Contact</legend><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="10 digit mobile number" pattern="[0-9+() -]{10,16}" required /></label></fieldset>
+            <fieldset><legend>Delivery address</legend><label>Full name<input name="name" type="text" autocomplete="name" placeholder="Your name" required /></label><label>Address<input name="address" type="text" autocomplete="street-address" placeholder="House number and street" required /></label><div class="form-row"><label>City<input name="city" type="text" autocomplete="address-level2" placeholder="City" required /></label><label>PIN code<input name="pin" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" placeholder="6 digit PIN" required /></label></div></fieldset>
+            <fieldset><legend>Payment</legend><label class="payment-option"><input type="radio" name="payment" value="cod" checked /><span><strong>Cash on delivery</strong><small>Pay when your order arrives</small></span><span class="payment-mark">COD</span></label><p class="demo-note">Demo checkout: this sample order is not sent to a store and no payment is collected.</p></fieldset>
+            <button class="button button-dark place-order" type="submit">Place demo order <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+        <aside class="checkout-summary"><p class="eyebrow">THE GOOD THINGS</p><h2>Your order</h2><div id="checkout-items"></div><div class="summary-line"><span>Subtotal</span><span id="checkout-subtotal">₹0</span></div><div class="summary-line"><span>Delivery</span><span id="checkout-shipping">₹0</span></div><div class="summary-line summary-total"><strong>Total</strong><strong id="checkout-total">₹0</strong></div><p class="summary-footnote">All prices include applicable taxes.</p></aside>
+      </div>
+    </section>
+
+    <section class="order-success" id="order-success" aria-labelledby="success-title" aria-modal="true" role="dialog" aria-hidden="true">
+      <div class="success-card"><div class="success-icon">✓</div><p class="eyebrow">THAT'S A WRAP</p><h1 id="success-title">A good thing<br /><em>is on its way.</em></h1><p class="success-copy">Your demo order <strong id="order-number"></strong> is all set. Thanks for spending a little of your day with us.</p><button class="button button-dark" id="done-button">Back to the shop <span aria-hidden="true">→</span></button><p class="demo-note">This was a sample checkout. No order was sent and no payment was taken.</p></div>
+    </section>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
